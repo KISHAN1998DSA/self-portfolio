@@ -1,0 +1,108 @@
+{
+  "personal": {
+    "name": "Kishan Thakur",
+    "role": "Creative Full-Stack Developer",
+    "email": "kishanthakur1998dsa@gmail.com",
+    "location": "Surat, Gujarat",
+    "bio": "I bridge the gap between complex engineering and elegant design. With over 5 years of experience, I specialize in building performant web applications that tell a story.",
+    "social": [
+      { "platform": "GitHub", "url": "https://github.com", "icon": "Github" },
+      { "platform": "LinkedIn", "url": "https://linkedin.com", "icon": "Linkedin" },
+      { "platform": "Twitter", "url": "https://twitter.com", "icon": "Twitter" }
+    ]
+  },
+  "labels": {
+    "heroPrefix": "Welcome to the world of",
+    "experienceBadge": "Years Exp.",
+    "projectLinkText": "View Project",
+    "footerCopyright": "All rights reserved.",
+    "footerMotto": "Inspired by Modern Classics"
+  },
+  "sections": {
+    "hero": {
+      "title": "Designing the Future of the Web",
+      "subtitle": "A blend of artistic vision and technical precision. I help brands build digital experiences that resonate.",
+      "cta": "Explore My Work"
+    },
+    "about": {
+      "title": "The Journey",
+      "content": "Starting as a graphic designer, I found my passion in the logic of code. Today, I create seamless digital products that are as functional as they are beautiful. My approach is user-centric, data-driven, and always evolving.",
+      "highlights": [
+        "Specialized in Next.js & TypeScript",
+        "Focused on Accessibility & Performance",
+        "Loves Minimalist Design"
+      ]
+    },
+    "skills": {
+      "title": "Technical Arsenal",
+      "categories": [
+        {
+          "name": "Frontend",
+          "items": ["React", "Next.js", "Tailwind CSS", "Framer Motion", "Three.js"]
+        },
+        {
+          "name": "Backend",
+          "items": ["Node.js", "PostgreSQL", "Prisma", "Redis"]
+        },
+        {
+          "name": "Tools",
+          "items": ["Figma", "Docker", "AWS", "CI/CD"]
+        }
+      ]
+    },
+    "projects": {
+      "title": "Selected Works",
+      "items": [
+        {
+          "title": "Lumina SaaS Dashboard",
+          "description": "A high-performance analytics dashboard for SaaS companies featuring real-time data visualization.",
+          "technologies": ["Next.js", "Recharts", "Tailwind"],
+          "link": "https://example.com/lumina",
+          "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800"
+        },
+        {
+          "title": "Zenith E-Commerce",
+          "description": "Premium shopping experience with smooth transitions and a minimal interface.",
+          "technologies": ["Shopify", "React", "Motion"],
+          "link": "https://example.com/zenith",
+          "image": "https://images.unsplash.com/photo-1557821552-17105176677c?auto=format&fit=crop&q=80&w=800"
+        },
+        {
+          "title": "Nimbus Cloud OS",
+          "description": "A conceptual operating system in the cloud with a focus on collaborative workflows.",
+          "technologies": ["WebAssembly", "React", "Go"],
+          "link": "https://example.com/nimbus",
+          "image": "https://images.unsplash.com/photo-1518433278981-167b128ee73a?auto=format&fit=crop&q=80&w=800"
+        }
+      ]
+    },
+    "experience": {
+      "title": "Experience",
+      "items": [
+        {
+          "company": "DesignFlow",
+          "role": "Lead Frontend Engineer",
+          "duration": "2022 - Present",
+          "description": "Architected the frontend for the main platform, improving lighthouse scores by 40%."
+        },
+        {
+          "company": "PixelPerfect",
+          "role": "Frontend Developer",
+          "duration": "2020 - 2022",
+          "description": "Developed and maintained multiple client projects using React and Styled Components."
+        },
+        {
+          "company": "Startup Hub",
+          "role": "Junior Web Developer",
+          "duration": "2018 - 2020",
+          "description": "Collaborated with cross-functional teams to build MVP features."
+        }
+      ]
+    },
+    "contact": {
+      "title": "Let's Connect",
+      "message": "I'm always open to discussing new projects, creative ideas, or opportunities to be part of your visions.",
+      "email": "kishanthakur1998dsa@gmail.com"
+    }
+  }
+}
