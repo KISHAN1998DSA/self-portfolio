@@ -33,25 +33,33 @@ export default function Navbar({ name }: NavbarProps) {
             initial={{ y: -100 }}
             animate={{ y: 0 }}
             className={cn(
-                "fixed top-0 left-0 right-0 z-50 transition-all duration-300 px-6 py-4",
-                scrolled ? "bg-white/80 backdrop-blur-md shadow-sm border-b border-gray-100" : "bg-transparent"
+                "fixed top-0 left-0 right-0 z-50 transition-all duration-500 px-6 py-5 md:px-12",
+                scrolled
+                    ? "bg-[#0a0a0b]/90 backdrop-blur-xl border-b border-white/5 py-4 shadow-2xl"
+                    : "bg-gradient-to-b from-black/50 to-transparent"
             )}
         >
             <div className="max-w-7xl mx-auto flex justify-between items-center">
-                <Link href="/" className="text-xl font-bold tracking-tighter uppercase">
-                    {name}<span className="text-indigo-600">.</span>
+                <Link href="/" className="group flex items-center gap-1">
+                    <span className="text-xl md:text-2xl font-black tracking-tighter uppercase text-white">
+                        {name}
+                    </span>
+                    <span className="text-blue-500 text-2xl font-black">.</span>
                 </Link>
-                <div className="hidden md:flex space-x-8">
+
+                <div className="hidden md:flex items-center space-x-10">
                     {navLinks.map((link) => (
                         <Link
                             key={link.name}
                             href={link.href}
-                            className="text-xs font-bold uppercase tracking-widest text-gray-500 hover:text-black transition-colors"
+                            className="text-[11px] font-bold uppercase tracking-[0.2em] text-white/70 hover:text-white transition-all transform hover:scale-105"
                         >
                             {link.name}
                         </Link>
                     ))}
                 </div>
+
+                {/* Mobile Menu Button (Optional, can add later if needed) */}
             </div>
         </motion.nav>
     );

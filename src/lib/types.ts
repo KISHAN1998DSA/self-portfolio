@@ -6,7 +6,8 @@ export interface Social {
 
 export interface SkillCategory {
     name: string;
-    items: string[];
+    color?: string;
+    items: { name: string; level: number }[];
 }
 
 export interface Project {
@@ -22,6 +23,7 @@ export interface ExperienceItem {
     role: string;
     duration: string;
     description: string;
+    achievements?: string[];
 }
 
 export interface Labels {
@@ -50,11 +52,14 @@ export interface PortfolioData {
         };
         about: {
             title: string;
+            heading: string;
             content: string;
-            highlights: string[];
+            stats: { label: string; value: string; icon: string }[];
+            services: { title: string; description: string; icon: string }[];
         };
         skills: {
             title: string;
+            subtitle?: string;
             categories: SkillCategory[];
         };
         projects: {
@@ -63,6 +68,7 @@ export interface PortfolioData {
         };
         experience: {
             title: string;
+            subtitle?: string;
             items: ExperienceItem[];
         };
         contact: {

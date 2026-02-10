@@ -25,28 +25,63 @@
       "cta": "Explore My Work"
     },
     "about": {
-      "title": "The Journey",
-      "content": "Starting as a graphic designer, I found my passion in the logic of code. Today, I create seamless digital products that are as functional as they are beautiful. My approach is user-centric, data-driven, and always evolving.",
-      "highlights": [
-        "Specialized in Next.js & TypeScript",
-        "Focused on Accessibility & Performance",
-        "Loves Minimalist Design"
+      "title": "About Me",
+      "heading": "I'm a passionate software developer specializing in modern web and mobile technologies",
+      "content": "With over 5 years of experience in software development, I've had the privilege of working on diverse projects ranging from enterprise applications to innovative startups. My expertise lies in React, React Native, and modern JavaScript frameworks.\n\nI'm passionate about creating intuitive user experiences, writing clean code, and staying up-to-date with the latest technology trends. When I'm not coding, you can find me contributing to open-source projects or exploring new frameworks.",
+      "stats": [
+        { "label": "Experience", "value": "5+ Years", "icon": "Award" },
+        { "label": "Completed", "value": "50+ Projects", "icon": "Users" },
+        { "label": "Cups of Coffee", "value": "1000+", "icon": "Coffee" }
+      ],
+      "services": [
+        { "title": "Web Development", "description": "Building responsive and performant web applications", "icon": "Code2" },
+        { "title": "Mobile Development", "description": "Creating native-like mobile experiences with React Native", "icon": "Smartphone" },
+        { "title": "Backend Integration", "description": "Seamless API integration and database management", "icon": "Database" }
       ]
     },
     "skills": {
-      "title": "Technical Arsenal",
+      "title": "Skills & Expertise",
+      "subtitle": "A comprehensive overview of my technical skills and proficiency levels",
       "categories": [
         {
           "name": "Frontend",
-          "items": ["React", "Next.js", "Tailwind CSS", "Framer Motion", "Three.js"]
+          "color": "blue",
+          "items": [
+            { "name": "React / Next.js", "level": 95 },
+            { "name": "TypeScript", "level": 90 },
+            { "name": "Tailwind CSS", "level": 92 },
+            { "name": "HTML/CSS", "level": 95 }
+          ]
+        },
+        {
+          "name": "Mobile Development",
+          "color": "pink",
+          "items": [
+            { "name": "React Native", "level": 90 },
+            { "name": "iOS Development", "level": 80 },
+            { "name": "Android Development", "level": 82 },
+            { "name": "Mobile UI/UX", "level": 88 }
+          ]
         },
         {
           "name": "Backend",
-          "items": ["Node.js", "PostgreSQL", "Prisma", "Redis"]
+          "color": "green",
+          "items": [
+            { "name": "Node.js", "level": 85 },
+            { "name": "Express.js", "level": 88 },
+            { "name": "PostgreSQL", "level": 80 },
+            { "name": "API Design", "level": 85 }
+          ]
         },
         {
           "name": "Tools",
-          "items": ["Figma", "Docker", "AWS", "CI/CD"]
+          "color": "red",
+          "items": [
+            { "name": "Git / GitHub", "level": 92 },
+            { "name": "Docker", "level": 78 },
+            { "name": "Figma", "level": 85 },
+            { "name": "CI/CD", "level": 80 }
+          ]
         }
       ]
     },
@@ -77,25 +112,41 @@
       ]
     },
     "experience": {
-      "title": "Experience",
+      "title": "Work Experience",
+      "subtitle": "My professional journey and key accomplishments",
       "items": [
         {
-          "company": "DesignFlow",
-          "role": "Lead Frontend Engineer",
-          "duration": "2022 - Present",
-          "description": "Architected the frontend for the main platform, improving lighthouse scores by 40%."
+          "company": "Tech Innovations Inc.",
+          "role": "Senior Full Stack Developer",
+          "duration": "Jan 2022 - Present",
+          "description": "Leading development of enterprise web applications using React and Node.js. Mentoring junior developers and architecting scalable solutions.",
+          "achievements": [
+            "Reduced application load time by 40%",
+            "Led team of 5 developers",
+            "Implemented CI/CD pipeline"
+          ]
         },
         {
-          "company": "PixelPerfect",
+          "company": "Digital Solutions Ltd.",
+          "role": "React Native Developer",
+          "duration": "Mar 2020 - Dec 2021",
+          "description": "Developed cross-platform mobile applications for iOS and Android. Collaborated with design team to create intuitive user experiences.",
+          "achievements": [
+            "Built 3 production apps with 50k+ downloads",
+            "Improved app performance by 35%",
+            "Integrated payment gateways"
+          ]
+        },
+        {
+          "company": "StartUp Ventures",
           "role": "Frontend Developer",
-          "duration": "2020 - 2022",
-          "description": "Developed and maintained multiple client projects using React and Styled Components."
-        },
-        {
-          "company": "Startup Hub",
-          "role": "Junior Web Developer",
-          "duration": "2018 - 2020",
-          "description": "Collaborated with cross-functional teams to build MVP features."
+          "duration": "Jun 2018 - Feb 2020",
+          "description": "Built responsive web applications and landing pages. Worked closely with clients to deliver custom solutions.",
+          "achievements": [
+            "Delivered 20+ client projects",
+            "Implemented responsive designs",
+            "Optimized SEO performance"
+          ]
         }
       ]
     },

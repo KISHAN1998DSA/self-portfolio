@@ -21,7 +21,6 @@ export default function Home() {
       />
       <About
         data={data.sections.about}
-        badgeText={data.labels.experienceBadge}
       />
       <Skills
         data={data.sections.skills}
